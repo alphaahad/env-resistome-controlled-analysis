@@ -1,0 +1,50 @@
+{
+ "runs": 65848,
+ "with_temp": 31694,
+ "with_gdp": 43275,
+ "with_temp_by_env": {
+  "human": 15822,
+  "other": 5809,
+  "gut_unspecified": 1907,
+  "soil": 1855,
+  "animal_gut": 1826,
+  "marine": 1662,
+  "sewage": 1208,
+  "freshwater": 1047,
+  "sediment": 437,
+  "air_indoor": 121
+ },
+ "temp_sanity_degC": {
+  "Copenhagen": 8.4,
+  "Delhi": 25.1,
+  "Abu Dhabi": 27.5,
+  "Oslo": 5.8
+ },
+ "unmatched_countries_top": {
+  "North Pacific Ocean": 513,
+  "Atlantic Ocean": 292,
+  "Pacific Ocean": 265,
+  "Antarctica": 169,
+  "French Polynesia": 118,
+  "Baltic Sea": 89,
+  "North Atlantic Ocean": 69,
+  "Cura\u00e7ao": 32,
+  "South Atlantic Ocean": 29,
+  "Arctic Ocean": 26,
+  "North Sea": 17,
+  "Venezuela": 16,
+  "French Southern Territories": 15,
+  "Lake Huron": 13,
+  "French Guiana": 12,
+  "Indian Ocean": 12,
+  "Pitcairn Islands": 11,
+  "Lake Erie": 9,
+  "Carribean Sea": 8,
+  "Taiwan": 7,
+  "Lake Ontario": 7,
+  "Lake Tanganyika": 7,
+  "Mediterranean Sea": 6,
+  "Ivory Coast": 6,
+  "Norwegian Sea": 6
+ }
+}

@@ -1,0 +1,1221 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="edge" attr.name="boot_frac" attr.type="double"/>
+<key id="d3" for="edge" attr.name="phi" attr.type="double"/>
+<key id="d2" for="node" attr.name="bridge" attr.type="boolean"/>
+<key id="d1" for="node" attr.name="home_env" attr.type="string"/>
+<key id="d0" for="node" attr.name="drug_class" attr.type="string"/>
+<graph edgedefault="undirected"><node id="ARR-3">
+  <data key="d0">Missing</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="aac(3)-I">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="aac(3)-IV">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="aac(3)-Ia">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="aac(6')-IIa">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="aac(6')-Ib-cr">
+  <data key="d0">Aminoglycoside/Fluoroquinolone/Quinolone</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="aac(6')-Ii">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="aac(6')-Im">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">human</data>
+  <data key="d2">False</data>
+</node>
+<node id="aadA10">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="aadA13">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="aadA2">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="aadA5">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="ampH">
+  <data key="d0">Missing</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="ampS">
+  <data key="d0">Missing</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="ant(3'')-Ia">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="ant(3'')-Ii-aac(6')-IId">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="ant(6)-Ia">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">human</data>
+  <data key="d2">True</data>
+</node>
+<node id="ant(6)-Ib">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">animal_gut</data>
+  <data key="d2">False</data>
+</node>
+<node id="aph(2'')-Ib">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">human</data>
+  <data key="d2">False</data>
+</node>
+<node id="aph(3'')-Ib">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="aph(3')-III">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">human</data>
+  <data key="d2">False</data>
+</node>
+<node id="aph(3')-IIb">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="aph(3')-IIc">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="aph(4)-Ia">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="aph(6)-Id">
+  <data key="d0">Aminoglycoside</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">True</data>
+</node>
+<node id="blaAER-1">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaCARB-10">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaCARB-5">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaGES-5">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaL1">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaMOX-5">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaMOX-6">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaNPS">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-1">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-10">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-101">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-119">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-129">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-2">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-20">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-205">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-21">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-211">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-212">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-280">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-281">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-296">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-333">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-334">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-373">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaOXA-427">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaPAO">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaSGM-6">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="blaSGM-7">
+  <data key="d0">Beta_lactam</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="catB3">
+  <data key="d0">Phenicol</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="catB7">
+  <data key="d0">Phenicol</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="catQ">
+  <data key="d0">Phenicol</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="cfr(C)">
+  <data key="d0">Lincosamide/Oxazolidinone/Phenicol/Pleuromutilin/Streptogramin_A</data>
+  <data key="d1">animal_gut</data>
+  <data key="d2">False</data>
+</node>
+<node id="cfxA6">
+  <data key="d0">Missing</data>
+  <data key="d1">human</data>
+  <data key="d2">False</data>
+</node>
+<node id="cmlA1">
+  <data key="d0">Phenicol</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="cphA1">
+  <data key="d0">Missing</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="dfrA17">
+  <data key="d0">Folate_pathway_antagonist</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="ere(A)">
+  <data key="d0">Macrolide</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="ere(D)">
+  <data key="d0">Macrolide</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="erm(F)">
+  <data key="d0">Lincosamide/Macrolide/Streptogramin_B</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="erm(G)">
+  <data key="d0">Lincosamide/Macrolide/Streptogramin_B</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="erm(Q)">
+  <data key="d0">Lincosamide/Macrolide/Streptogramin_B</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="fosA">
+  <data key="d0">Fosfomycin</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="lnu(B)">
+  <data key="d0">Lincosamide</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="lnu(C)">
+  <data key="d0">Lincosamide</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="lnu(P)">
+  <data key="d0">Lincosamide</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="lsa(E)">
+  <data key="d0">Lincosamide/Pleuromutilin/Streptogramin_A</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="mef(A)">
+  <data key="d0">Macrolide</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">True</data>
+</node>
+<node id="mef(B)">
+  <data key="d0">Macrolide</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="mef(C)">
+  <data key="d0">Macrolide</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="mph(A)">
+  <data key="d0">Macrolide</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="mph(C)">
+  <data key="d0">Macrolide</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="mph(E)">
+  <data key="d0">Macrolide</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="mph(G)">
+  <data key="d0">Macrolide</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="msr(A)">
+  <data key="d0">Macrolide/Streptogramin_B</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="msr(C)">
+  <data key="d0">Macrolide/Streptogramin_B</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="msr(D)">
+  <data key="d0">Macrolide/Streptogramin_B</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">True</data>
+</node>
+<node id="msr(E)">
+  <data key="d0">Macrolide/Streptogramin_B</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="oqxA">
+  <data key="d0">Quinolone</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="oqxB">
+  <data key="d0">Quinolone</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">True</data>
+</node>
+<node id="qnrVC4">
+  <data key="d0">Quinolone</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="sul1">
+  <data key="d0">Folate_pathway_antagonist</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="sul2">
+  <data key="d0">Folate_pathway_antagonist</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="tet(32)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">human</data>
+  <data key="d2">True</data>
+</node>
+<node id="tet(33)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="tet(39)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<node id="tet(40)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">human</data>
+  <data key="d2">True</data>
+</node>
+<node id="tet(44)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">animal_gut</data>
+  <data key="d2">True</data>
+</node>
+<node id="tet(A)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="tet(O)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">human</data>
+  <data key="d2">True</data>
+</node>
+<node id="tet(O/32/O)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">human</data>
+  <data key="d2">False</data>
+</node>
+<node id="tet(O/W)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">human</data>
+  <data key="d2">False</data>
+</node>
+<node id="tet(Q)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">human</data>
+  <data key="d2">True</data>
+</node>
+<node id="tet(W)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">animal_gut</data>
+  <data key="d2">True</data>
+</node>
+<node id="tet(W/32/O)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">animal_gut</data>
+  <data key="d2">False</data>
+</node>
+<node id="tet(X)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="tet(Z)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="tetA(46)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="tetA(P)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">sewage</data>
+  <data key="d2">True</data>
+</node>
+<node id="tetB(46)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">air_indoor</data>
+  <data key="d2">False</data>
+</node>
+<node id="tetB(P)">
+  <data key="d0">Tetracycline</data>
+  <data key="d1">sewage</data>
+  <data key="d2">False</data>
+</node>
+<edge source="ARR-3" target="aac(6')-Ib-cr">
+  <data key="d3">0.46227818960567996</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="aac(3)-I" target="aac(3)-Ia">
+  <data key="d3">0.5256056748588955</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aac(3)-IV" target="aph(4)-Ia">
+  <data key="d3">0.6444993604808645</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="aac(3)-Ia" target="blaOXA-20">
+  <data key="d3">0.45017504244700096</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="aac(3)-Ia" target="blaOXA-211">
+  <data key="d3">0.44154439249890254</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="aac(3)-Ia" target="blaOXA-280">
+  <data key="d3">0.44605411627882297</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="aac(3)-Ia" target="blaOXA-281">
+  <data key="d3">0.45480387417535306</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="aac(3)-Ia" target="blaOXA-333">
+  <data key="d3">0.4369992966252967</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="aac(3)-Ia" target="blaOXA-334">
+  <data key="d3">0.4453208415811043</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="aac(3)-Ia" target="blaOXA-373">
+  <data key="d3">0.4607384647200227</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="aac(6')-IIa" target="blaOXA-21">
+  <data key="d3">0.48994993628104494</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="aac(6')-Ii" target="msr(C)">
+  <data key="d3">0.7244416510537912</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aac(6')-Im" target="aph(2'')-Ib">
+  <data key="d3">0.6786110542847195</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aadA10" target="blaOXA-10">
+  <data key="d3">0.45246039372035934</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="aadA13" target="blaOXA-10">
+  <data key="d3">0.4915686180610595</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="aadA13" target="blaOXA-101">
+  <data key="d3">0.5068609424497379</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aadA13" target="blaOXA-205">
+  <data key="d3">0.5331362635107219</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aadA13" target="mph(G)">
+  <data key="d3">0.4620213875739729</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="aadA2" target="ant(3'')-Ia">
+  <data key="d3">0.4423117817121626</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="aadA2" target="cmlA1">
+  <data key="d3">0.48482631280045285</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aadA5" target="dfrA17">
+  <data key="d3">0.4639347384509303</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="aadA5" target="mph(A)">
+  <data key="d3">0.557186172610686</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ampH" target="ampS">
+  <data key="d3">0.5733040881676353</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ampH" target="cphA1">
+  <data key="d3">0.5218815064187425</data>
+  <data key="d4">0.9</data>
+</edge>
+<edge source="ampS" target="blaOXA-427">
+  <data key="d3">0.484034842076886</data>
+  <data key="d4">0.9</data>
+</edge>
+<edge source="ampS" target="cphA1">
+  <data key="d3">0.5631210154531029</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="ant(3'')-Ia" target="aph(3'')-Ib">
+  <data key="d3">0.44324367255190983</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="ant(3'')-Ia" target="aph(6)-Id">
+  <data key="d3">0.4401326399703147</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="ant(3'')-Ia" target="sul1">
+  <data key="d3">0.5604380042556641</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ant(3'')-Ia" target="tet(A)">
+  <data key="d3">0.4542628164828464</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="ant(3'')-Ii-aac(6')-IId" target="blaOXA-101">
+  <data key="d3">0.502583340543693</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="ant(3'')-Ii-aac(6')-IId" target="blaOXA-205">
+  <data key="d3">0.47638046281570967</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="ant(6)-Ia" target="cfr(C)">
+  <data key="d3">0.5201601253153865</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ant(6)-Ia" target="tet(32)">
+  <data key="d3">0.4942942274611342</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ant(6)-Ia" target="tet(40)">
+  <data key="d3">0.622834888249085</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ant(6)-Ia" target="tet(O)">
+  <data key="d3">0.5780739290131989</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ant(6)-Ia" target="tet(O/32/O)">
+  <data key="d3">0.5779016565061192</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ant(6)-Ia" target="tet(O/W)">
+  <data key="d3">0.4944449985678005</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ant(6)-Ia" target="tet(Q)">
+  <data key="d3">0.4701435588082058</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ant(6)-Ia" target="tet(W)">
+  <data key="d3">0.521353016686855</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ant(6)-Ia" target="tet(W/32/O)">
+  <data key="d3">0.45914331149572984</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ant(6)-Ib" target="tet(44)">
+  <data key="d3">0.5018639460098142</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aph(3'')-Ib" target="aph(6)-Id">
+  <data key="d3">0.7558469762545644</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aph(3'')-Ib" target="sul1">
+  <data key="d3">0.43686797031839675</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="aph(3'')-Ib" target="sul2">
+  <data key="d3">0.5556148599381326</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aph(3'')-Ib" target="tet(A)">
+  <data key="d3">0.45512816858254046</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="aph(3')-III" target="cfr(C)">
+  <data key="d3">0.4410920033143964</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="aph(3')-IIb" target="blaPAO">
+  <data key="d3">0.5497658888312178</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aph(3')-IIb" target="catB7">
+  <data key="d3">0.5432416234529819</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aph(3')-IIc" target="blaL1">
+  <data key="d3">0.591512744977491</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aph(6)-Id" target="sul1">
+  <data key="d3">0.44456450770435785</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="aph(6)-Id" target="sul2">
+  <data key="d3">0.5526237935877537</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="aph(6)-Id" target="tet(A)">
+  <data key="d3">0.4642143665012708</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="blaAER-1" target="blaNPS">
+  <data key="d3">0.49438097835742173</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaAER-1" target="blaOXA-101">
+  <data key="d3">0.4881600601818226</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="blaAER-1" target="blaOXA-205">
+  <data key="d3">0.47842386343717475</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="blaCARB-10" target="blaCARB-5">
+  <data key="d3">0.4667834204937629</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="blaGES-5" target="blaOXA-101">
+  <data key="d3">0.4721785401728977</data>
+  <data key="d4">0.9</data>
+</edge>
+<edge source="blaMOX-5" target="blaMOX-6">
+  <data key="d3">0.5220940673098048</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaNPS" target="blaOXA-101">
+  <data key="d3">0.4971888640206722</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="blaNPS" target="blaOXA-205">
+  <data key="d3">0.5093939871661134</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="blaOXA-1" target="catB3">
+  <data key="d3">0.4751066215165822</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="blaOXA-10" target="blaOXA-101">
+  <data key="d3">0.6069063397329024</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-10" target="blaOXA-119">
+  <data key="d3">0.4960337913054684</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="blaOXA-10" target="blaOXA-129">
+  <data key="d3">0.537230930600659</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-10" target="blaOXA-2">
+  <data key="d3">0.5248922748589304</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="blaOXA-10" target="blaOXA-205">
+  <data key="d3">0.5403128000020758</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="blaOXA-10" target="mph(G)">
+  <data key="d3">0.48797101116374814</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="blaOXA-10" target="qnrVC4">
+  <data key="d3">0.46114099065424957</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="blaOXA-101" target="blaOXA-119">
+  <data key="d3">0.5497153188200925</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-101" target="blaOXA-129">
+  <data key="d3">0.4877982100720651</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="blaOXA-101" target="blaOXA-2">
+  <data key="d3">0.5145837711947991</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-101" target="blaOXA-205">
+  <data key="d3">0.6064794828368582</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-101" target="catQ">
+  <data key="d3">0.4751725728945343</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="blaOXA-101" target="ere(A)">
+  <data key="d3">0.45082755789376605</data>
+  <data key="d4">0.9</data>
+</edge>
+<edge source="blaOXA-101" target="mph(G)">
+  <data key="d3">0.48649338578333223</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="blaOXA-119" target="blaOXA-2">
+  <data key="d3">0.45456852225982103</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="blaOXA-119" target="blaOXA-205">
+  <data key="d3">0.5755965667491275</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-2" target="blaOXA-205">
+  <data key="d3">0.48028935155383107</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="blaOXA-20" target="blaOXA-373">
+  <data key="d3">0.4548510114599932</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="blaOXA-205" target="catQ">
+  <data key="d3">0.4732898927777571</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="blaOXA-205" target="mph(G)">
+  <data key="d3">0.4796073315946656</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="blaOXA-211" target="blaOXA-212">
+  <data key="d3">0.6779919406545696</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-211" target="blaOXA-280">
+  <data key="d3">0.7394573437303119</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-211" target="blaOXA-281">
+  <data key="d3">0.6329063218520912</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-211" target="blaOXA-333">
+  <data key="d3">0.731553979647822</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-211" target="blaOXA-334">
+  <data key="d3">0.5913458511811484</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-211" target="blaOXA-373">
+  <data key="d3">0.6745952363956432</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-212" target="blaOXA-280">
+  <data key="d3">0.6733009938676191</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-212" target="blaOXA-281">
+  <data key="d3">0.6054081237032827</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-212" target="blaOXA-333">
+  <data key="d3">0.6703822821425531</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-212" target="blaOXA-334">
+  <data key="d3">0.5880266240771492</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-212" target="blaOXA-373">
+  <data key="d3">0.6545409478218068</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-280" target="blaOXA-281">
+  <data key="d3">0.6076554291738755</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-280" target="blaOXA-333">
+  <data key="d3">0.7368690985137193</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-280" target="blaOXA-334">
+  <data key="d3">0.5670012975299429</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-280" target="blaOXA-373">
+  <data key="d3">0.6338480441838648</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-281" target="blaOXA-333">
+  <data key="d3">0.6189408557577046</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-281" target="blaOXA-334">
+  <data key="d3">0.5537136966930148</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-281" target="blaOXA-373">
+  <data key="d3">0.6333419119248673</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-296" target="blaOXA-427">
+  <data key="d3">0.48949649370683845</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="blaOXA-333" target="blaOXA-334">
+  <data key="d3">0.5900088098632316</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-333" target="blaOXA-373">
+  <data key="d3">0.6524167424674435</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaOXA-334" target="blaOXA-373">
+  <data key="d3">0.5719578153163223</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaPAO" target="catB7">
+  <data key="d3">0.5740187556510027</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="blaSGM-6" target="blaSGM-7">
+  <data key="d3">0.5356063517108199</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="cfr(C)" target="tet(32)">
+  <data key="d3">0.5030883146640416</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="cfr(C)" target="tet(40)">
+  <data key="d3">0.5648382850193061</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="cfr(C)" target="tet(O)">
+  <data key="d3">0.5439381875193484</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="cfr(C)" target="tet(O/32/O)">
+  <data key="d3">0.56507804972229</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="cfr(C)" target="tet(O/W)">
+  <data key="d3">0.4543625805216606</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="cfr(C)" target="tet(W)">
+  <data key="d3">0.45775332471797686</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="cfr(C)" target="tet(W/32/O)">
+  <data key="d3">0.45375993761420585</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="cfxA6" target="tet(40)">
+  <data key="d3">0.4726036974225942</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="cmlA1" target="mef(B)">
+  <data key="d3">0.48901315664466</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="ere(A)" target="ere(D)">
+  <data key="d3">0.47101496774179513</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="ere(A)" target="mph(G)">
+  <data key="d3">0.4880058499656762</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="ere(D)" target="mph(G)">
+  <data key="d3">0.4850426321012477</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="erm(F)" target="tet(Q)">
+  <data key="d3">0.4796924593604654</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="erm(F)" target="tet(X)">
+  <data key="d3">0.5997832616253822</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="erm(G)" target="lnu(C)">
+  <data key="d3">0.46593607046094027</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="erm(Q)" target="lnu(P)">
+  <data key="d3">0.47998279011594597</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="erm(Q)" target="tetA(P)">
+  <data key="d3">0.448457339505448</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="fosA" target="oqxA">
+  <data key="d3">0.6539762664656672</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="fosA" target="oqxB">
+  <data key="d3">0.46680805784956797</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="lnu(B)" target="lsa(E)">
+  <data key="d3">0.7412416037990517</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="lnu(C)" target="tet(40)">
+  <data key="d3">0.49446010542439534</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="lnu(C)" target="tet(O)">
+  <data key="d3">0.478189873166868</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="lnu(C)" target="tet(O/32/O)">
+  <data key="d3">0.48213592408769856</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="lnu(C)" target="tet(O/W)">
+  <data key="d3">0.45141112424411123</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="mef(A)" target="msr(D)">
+  <data key="d3">0.5116882759726951</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="mef(C)" target="mph(G)">
+  <data key="d3">0.610892887594657</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="mph(C)" target="msr(A)">
+  <data key="d3">0.5103995008989975</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="mph(E)" target="mph(G)">
+  <data key="d3">0.45465275643804065</data>
+  <data key="d4">0.94</data>
+</edge>
+<edge source="mph(E)" target="msr(E)">
+  <data key="d3">0.7054770046336354</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="mph(E)" target="tet(39)">
+  <data key="d3">0.5611588472094079</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="mph(G)" target="tet(39)">
+  <data key="d3">0.4524680749674919</data>
+  <data key="d4">0.9</data>
+</edge>
+<edge source="msr(E)" target="tet(39)">
+  <data key="d3">0.5435941452721518</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="oqxA" target="oqxB">
+  <data key="d3">0.515385855809944</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="sul1" target="tet(A)">
+  <data key="d3">0.4583533617872189</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="sul2" target="tet(A)">
+  <data key="d3">0.4732573664823308</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(32)" target="tet(40)">
+  <data key="d3">0.5871751346846608</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(32)" target="tet(O)">
+  <data key="d3">0.5908017005445441</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(32)" target="tet(O/32/O)">
+  <data key="d3">0.6042927831251749</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(32)" target="tet(O/W)">
+  <data key="d3">0.49819559753962267</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(32)" target="tet(Q)">
+  <data key="d3">0.5190407323723754</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(32)" target="tet(W)">
+  <data key="d3">0.534559942231587</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="tet(32)" target="tet(W/32/O)">
+  <data key="d3">0.4655925909939123</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(33)" target="tet(Z)">
+  <data key="d3">0.5386063929647643</data>
+  <data key="d4">0.98</data>
+</edge>
+<edge source="tet(40)" target="tet(44)">
+  <data key="d3">0.44617368076392583</data>
+  <data key="d4">0.92</data>
+</edge>
+<edge source="tet(40)" target="tet(O)">
+  <data key="d3">0.6299414120539307</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(40)" target="tet(O/32/O)">
+  <data key="d3">0.6640168260161678</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(40)" target="tet(O/W)">
+  <data key="d3">0.5915577319205543</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(40)" target="tet(Q)">
+  <data key="d3">0.533530957935313</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(40)" target="tet(W)">
+  <data key="d3">0.5814911837051818</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(40)" target="tet(W/32/O)">
+  <data key="d3">0.540983374376325</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O)" target="tet(O/32/O)">
+  <data key="d3">0.688429331308379</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O)" target="tet(O/W)">
+  <data key="d3">0.511926517456615</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O)" target="tet(Q)">
+  <data key="d3">0.565503413377316</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O)" target="tet(W)">
+  <data key="d3">0.5934267645824163</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O)" target="tet(W/32/O)">
+  <data key="d3">0.49227085331387854</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O/32/O)" target="tet(O/W)">
+  <data key="d3">0.5313015821864973</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O/32/O)" target="tet(Q)">
+  <data key="d3">0.5422706967343284</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O/32/O)" target="tet(W)">
+  <data key="d3">0.5704125914065732</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O/32/O)" target="tet(W/32/O)">
+  <data key="d3">0.5137739218916961</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O/W)" target="tet(W)">
+  <data key="d3">0.5342754228063975</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(O/W)" target="tet(W/32/O)">
+  <data key="d3">0.584327438392404</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(Q)" target="tet(W)">
+  <data key="d3">0.5680156217116649</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tet(W)" target="tet(W/32/O)">
+  <data key="d3">0.4591142357554075</data>
+  <data key="d4">0.96</data>
+</edge>
+<edge source="tetA(46)" target="tetB(46)">
+  <data key="d3">0.6638896353990352</data>
+  <data key="d4">1.0</data>
+</edge>
+<edge source="tetA(P)" target="tetB(P)">
+  <data key="d3">0.5813910500097857</data>
+  <data key="d4">1.0</data>
+</edge>
+</graph></graphml>

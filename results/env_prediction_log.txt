@@ -1,0 +1,44 @@
+genes       random            majority       0s
+genes       random            logreg        78s
+genes       random            lightgbm     133s
+genes       unseen_project    majority       0s
+genes       unseen_project    logreg        23s
+genes       unseen_project    lightgbm     146s
+genes       unseen_continent  majority       0s
+genes       unseen_continent  logreg        47s
+genes       unseen_continent  lightgbm     199s
+genes+load  random            logreg        28s
+genes+load  random            lightgbm     115s
+genes+load  unseen_project    logreg        20s
+genes+load  unseen_project    lightgbm     115s
+genes+load  unseen_continent  logreg        21s
+genes+load  unseen_continent  lightgbm     120s
+  features           scheme    model  balanced_acc  bal_sd  macro_f1  f1_sd  folds
+     genes           random lightgbm         0.779   0.027     0.799  0.024      5
+     genes           random   logreg         0.760   0.022     0.748  0.014      5
+     genes           random majority         0.125   0.000     0.052  0.000      5
+     genes unseen_continent lightgbm         0.605   0.094     0.571  0.097      6
+     genes unseen_continent   logreg         0.584   0.055     0.536  0.071      6
+     genes unseen_continent majority         0.143   0.029     0.045  0.023      6
+     genes   unseen_project lightgbm         0.668   0.042     0.678  0.029      5
+     genes   unseen_project   logreg         0.646   0.025     0.631  0.020      5
+     genes   unseen_project majority         0.125   0.000     0.052  0.005      5
+genes+load           random lightgbm         0.786   0.028     0.805  0.027      5
+genes+load           random   logreg         0.760   0.021     0.750  0.014      5
+genes+load unseen_continent lightgbm         0.620   0.101     0.578  0.100      6
+genes+load unseen_continent   logreg         0.582   0.046     0.536  0.072      6
+genes+load   unseen_project lightgbm         0.668   0.045     0.677  0.031      5
+genes+load   unseen_project   logreg         0.647   0.028     0.633  0.025      5
+  features       heldout  n_test  n_classes_test  balanced_acc  macro_f1
+     genes        Africa     249               5         0.596     0.595
+     genes          Asia    1303               8         0.695     0.674
+     genes        Europe    2623               8         0.653     0.667
+     genes North America    5144               8         0.542     0.553
+     genes       Oceania    2159               7         0.689     0.517
+     genes South America     232               7         0.455     0.418
+genes+load        Africa     249               5         0.640     0.626
+genes+load          Asia    1303               8         0.672     0.656
+genes+load        Europe    2623               8         0.665     0.677
+genes+load North America    5144               8         0.554     0.566
+genes+load       Oceania    2159               7         0.737     0.533
+genes+load South America     232               7         0.454     0.407

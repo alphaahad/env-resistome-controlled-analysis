@@ -1,0 +1,13 @@
+subset,scheme,features,balanced_acc,sd,macro_f1
+all 8 envs,random,ARG + genus,0.925,0.041,0.933
+all 8 envs,random,ARG only,0.779,0.027,0.799
+all 8 envs,random,genus only,0.919,0.044,0.926
+all 8 envs,unseen_project,ARG + genus,0.8,0.047,0.812
+all 8 envs,unseen_project,ARG only,0.668,0.042,0.678
+all 8 envs,unseen_project,genus only,0.798,0.05,0.81
+hard 4 envs,random,ARG + genus,0.889,0.029,0.887
+hard 4 envs,random,ARG only,0.684,0.011,0.691
+hard 4 envs,random,genus only,0.887,0.025,0.884
+hard 4 envs,unseen_project,ARG + genus,0.85,0.059,0.858
+hard 4 envs,unseen_project,ARG only,0.633,0.046,0.634
+hard 4 envs,unseen_project,genus only,0.846,0.057,0.856

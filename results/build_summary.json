@@ -1,0 +1,51 @@
+{
+ "runs_total": 214022,
+ "runs_with_arg_hits": 119232,
+ "runs_zero_hit_in_diversity": 93123,
+ "min_bact_frag": 10000,
+ "runs_qc": 65848,
+ "projects_qc": 4311,
+ "qc_by_env": {
+  "human": 32975,
+  "other": 15705,
+  "gut_unspecified": 5721,
+  "marine": 3953,
+  "animal_gut": 2186,
+  "soil": 1953,
+  "sewage": 1326,
+  "freshwater": 1249,
+  "sediment": 527,
+  "air_indoor": 215,
+  "oral": 38
+ },
+ "qc_by_env_with_latlon": {
+  "human": 16752,
+  "other": 6018,
+  "marine": 3816,
+  "gut_unspecified": 1907,
+  "soil": 1855,
+  "animal_gut": 1826,
+  "sewage": 1210,
+  "freshwater": 1138,
+  "sediment": 492,
+  "air_indoor": 122
+ },
+ "qc_by_env_countries": {
+  "air_indoor": 8,
+  "animal_gut": 13,
+  "freshwater": 36,
+  "gut_unspecified": 9,
+  "human": 58,
+  "marine": 52,
+  "oral": 0,
+  "other": 89,
+  "sediment": 31,
+  "sewage": 70,
+  "soil": 21
+ },
+ "phyla_over_bact_ratio_quantiles": {
+  "0.05": 0.107,
+  "0.5": 0.356,
+  "0.95": 0.765
+ }
+}

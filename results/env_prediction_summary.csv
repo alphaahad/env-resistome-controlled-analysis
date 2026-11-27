@@ -1,0 +1,16 @@
+features,scheme,model,balanced_acc,bal_sd,macro_f1,f1_sd,folds
+genes,random,lightgbm,0.779,0.027,0.799,0.024,5
+genes,random,logreg,0.76,0.022,0.748,0.014,5
+genes,random,majority,0.125,0.0,0.052,0.0,5
+genes,unseen_continent,lightgbm,0.605,0.094,0.571,0.097,6
+genes,unseen_continent,logreg,0.584,0.055,0.536,0.071,6
+genes,unseen_continent,majority,0.143,0.029,0.045,0.023,6
+genes,unseen_project,lightgbm,0.668,0.042,0.678,0.029,5
+genes,unseen_project,logreg,0.646,0.025,0.631,0.02,5
+genes,unseen_project,majority,0.125,0.0,0.052,0.005,5
+genes+load,random,lightgbm,0.786,0.028,0.805,0.027,5
+genes+load,random,logreg,0.76,0.021,0.75,0.014,5
+genes+load,unseen_continent,lightgbm,0.62,0.101,0.578,0.1,6
+genes+load,unseen_continent,logreg,0.582,0.046,0.536,0.072,6
+genes+load,unseen_project,lightgbm,0.668,0.045,0.677,0.031,5
+genes+load,unseen_project,logreg,0.647,0.028,0.633,0.025,5

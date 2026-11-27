@@ -1,0 +1,165 @@
+{
+ "genes_in_matrix": 416,
+ "genes_tested_network(prev>=2%)": 274,
+ "bridge_genes": 38,
+ "bridge_with_sewage": 35,
+ "network_nodes": 106,
+ "network_edges": 171,
+ "communities": 25,
+ "top_bridges": {
+  "tet(C)": {
+   "drug_class": "Tetracycline",
+   "host_max": 0.137,
+   "natural_max": 0.46,
+   "sewage": 0.779
+  },
+  "sul1": {
+   "drug_class": "Folate_pathway_antagonist",
+   "host_max": 0.221,
+   "natural_max": 0.438,
+   "sewage": 0.85
+  },
+  "oqxB": {
+   "drug_class": "Quinolone",
+   "host_max": 0.271,
+   "natural_max": 0.431,
+   "sewage": 0.583
+  },
+  "ant(3'')-Ia": {
+   "drug_class": "Aminoglycoside",
+   "host_max": 0.172,
+   "natural_max": 0.363,
+   "sewage": 0.848
+  },
+  "sul2": {
+   "drug_class": "Folate_pathway_antagonist",
+   "host_max": 0.438,
+   "natural_max": 0.35,
+   "sewage": 0.848
+  },
+  "aph(3'')-Ib": {
+   "drug_class": "Aminoglycoside",
+   "host_max": 0.343,
+   "natural_max": 0.306,
+   "sewage": 0.824
+  },
+  "aph(6)-Id": {
+   "drug_class": "Aminoglycoside",
+   "host_max": 0.337,
+   "natural_max": 0.291,
+   "sewage": 0.82
+  },
+  "tet(A)": {
+   "drug_class": "Tetracycline",
+   "host_max": 0.268,
+   "natural_max": 0.274,
+   "sewage": 0.791
+  },
+  "aph(3')-Ia": {
+   "drug_class": "Aminoglycoside",
+   "host_max": 0.137,
+   "natural_max": 0.252,
+   "sewage": 0.418
+  },
+  "tet(M)": {
+   "drug_class": "Tetracycline",
+   "host_max": 0.704,
+   "natural_max": 0.245,
+   "sewage": 0.759
+  },
+  "lsa(B)": {
+   "drug_class": "Lincosamide/Streptogramin_A",
+   "host_max": 0.14,
+   "natural_max": 0.234,
+   "sewage": 0.094
+  },
+  "msr(D)": {
+   "drug_class": "Macrolide/Streptogramin_B",
+   "host_max": 0.645,
+   "natural_max": 0.221,
+   "sewage": 0.714
+  }
+ },
+ "top_betweenness": [
+  {
+   "gene": "mph(G)",
+   "drug_class": "Macrolide",
+   "home_env": "sewage",
+   "bridge": false,
+   "degree": 9,
+   "betweenness": 0.015
+  },
+  {
+   "gene": "blaOXA-101",
+   "drug_class": "Beta_lactam",
+   "home_env": "sewage",
+   "bridge": false,
+   "degree": 13,
+   "betweenness": 0.013
+  },
+  {
+   "gene": "tet(40)",
+   "drug_class": "Tetracycline",
+   "home_env": "human",
+   "bridge": true,
+   "degree": 12,
+   "betweenness": 0.009
+  },
+  {
+   "gene": "blaOXA-10",
+   "drug_class": "Beta_lactam",
+   "home_env": "sewage",
+   "bridge": false,
+   "degree": 9,
+   "betweenness": 0.008
+  },
+  {
+   "gene": "blaOXA-205",
+   "drug_class": "Beta_lactam",
+   "home_env": "sewage",
+   "bridge": false,
+   "degree": 10,
+   "betweenness": 0.006
+  },
+  {
+   "gene": "tet(Q)",
+   "drug_class": "Tetracycline",
+   "home_env": "human",
+   "bridge": true,
+   "degree": 7,
+   "betweenness": 0.005
+  },
+  {
+   "gene": "cfr(C)",
+   "drug_class": "Lincosamide/Oxazolidinone/Phenicol/Pleuromutilin/Streptogramin_A",
+   "home_env": "animal_gut",
+   "bridge": false,
+   "degree": 9,
+   "betweenness": 0.003
+  },
+  {
+   "gene": "tet(44)",
+   "drug_class": "Tetracycline",
+   "home_env": "animal_gut",
+   "bridge": true,
+   "degree": 2,
+   "betweenness": 0.003
+  },
+  {
+   "gene": "lnu(C)",
+   "drug_class": "Lincosamide",
+   "home_env": "sewage",
+   "bridge": true,
+   "degree": 5,
+   "betweenness": 0.003
+  },
+  {
+   "gene": "erm(F)",
+   "drug_class": "Lincosamide/Macrolide/Streptogramin_B",
+   "home_env": "sewage",
+   "bridge": true,
+   "degree": 2,
+   "betweenness": 0.003
+  }
+ ]
+}

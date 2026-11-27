@@ -1,0 +1,8 @@
+env,t_min,t_med,t_max,sites
+animal_gut,-1.8,16.8,27.1,30
+freshwater,-22.4,9.5,27.1,304
+gut_unspecified,0.6,10.6,27.4,34
+human,-3.2,11.1,27.6,746
+sediment,-17.6,8.7,27.0,151
+sewage,-17.3,9.4,28.4,313
+soil,-23.4,9.7,26.5,289

@@ -1,0 +1,226 @@
+{
+ "air_indoor": {
+  "n_runs": 215,
+  "n_projects": 27,
+  "platform_share": {
+   "ILLUMINA": 1.0
+  },
+  "A_pooled_balanced": [
+   0.715,
+   0.682,
+   0.751
+  ],
+  "B_within_project": [
+   0.645,
+   0.521,
+   0.76
+  ],
+  "B_n_projects": 6,
+  "C_illumina_only": [
+   0.715,
+   0.682,
+   0.748
+  ],
+  "C_n_runs": 215,
+  "D_between_project": null
+ },
+ "animal_gut": {
+  "n_runs": 2186,
+  "n_projects": 42,
+  "platform_share": {
+   "ILLUMINA": 1.0
+  },
+  "A_pooled_balanced": [
+   0.678,
+   0.657,
+   0.693
+  ],
+  "B_within_project": [
+   0.523,
+   0.396,
+   0.644
+  ],
+  "B_n_projects": 11,
+  "C_illumina_only": [
+   0.676,
+   0.658,
+   0.703
+  ],
+  "C_n_runs": 2186,
+  "D_between_project": [
+   0.708,
+   19
+  ]
+ },
+ "freshwater": {
+  "n_runs": 1229,
+  "n_projects": 471,
+  "platform_share": {
+   "ILLUMINA": 0.998,
+   "ION_TORRENT": 0.002
+  },
+  "A_pooled_balanced": [
+   0.181,
+   0.143,
+   0.221
+  ],
+  "B_within_project": [
+   0.365,
+   0.208,
+   0.506
+  ],
+  "B_n_projects": 13,
+  "C_illumina_only": [
+   0.185,
+   0.14,
+   0.23
+  ],
+  "C_n_runs": 1227,
+  "D_between_project": [
+   0.292,
+   51
+  ]
+ },
+ "human": {
+  "n_runs": 3996,
+  "n_projects": 243,
+  "platform_share": {
+   "ILLUMINA": 0.887,
+   "ION_TORRENT": 0.108,
+   "BGISEQ": 0.005
+  },
+  "A_pooled_balanced": [
+   0.661,
+   0.631,
+   0.698
+  ],
+  "B_within_project": [
+   0.437,
+   0.387,
+   0.486
+  ],
+  "B_n_projects": 53,
+  "C_illumina_only": [
+   0.669,
+   0.64,
+   0.699
+  ],
+  "C_n_runs": 3544,
+  "D_between_project": [
+   0.702,
+   130
+  ]
+ },
+ "marine": {
+  "n_runs": 3887,
+  "n_projects": 401,
+  "platform_share": {
+   "ILLUMINA": 0.996,
+   "LS454": 0.004
+  },
+  "A_pooled_balanced": [
+   0.35,
+   0.315,
+   0.385
+  ],
+  "B_within_project": [
+   0.294,
+   0.185,
+   0.407
+  ],
+  "B_n_projects": 26,
+  "C_illumina_only": [
+   0.35,
+   0.297,
+   0.377
+  ],
+  "C_n_runs": 3873,
+  "D_between_project": [
+   0.735,
+   50
+  ]
+ },
+ "sediment": {
+  "n_runs": 522,
+  "n_projects": 297,
+  "platform_share": {
+   "ILLUMINA": 1.0
+  },
+  "A_pooled_balanced": [
+   0.167,
+   0.139,
+   0.195
+  ],
+  "B_within_project": null,
+  "B_n_projects": 2,
+  "C_illumina_only": [
+   0.17,
+   0.149,
+   0.197
+  ],
+  "C_n_runs": 522,
+  "D_between_project": [
+   0.189,
+   19
+  ]
+ },
+ "sewage": {
+  "n_runs": 1326,
+  "n_projects": 174,
+  "platform_share": {
+   "ILLUMINA": 0.983,
+   "ION_TORRENT": 0.017,
+   "PACBIO_SMRT": 0.001
+  },
+  "A_pooled_balanced": [
+   0.647,
+   0.621,
+   0.668
+  ],
+  "B_within_project": [
+   0.626,
+   0.463,
+   0.758
+  ],
+  "B_n_projects": 11,
+  "C_illumina_only": [
+   0.673,
+   0.654,
+   0.694
+  ],
+  "C_n_runs": 1303,
+  "D_between_project": [
+   0.736,
+   27
+  ]
+ },
+ "soil": {
+  "n_runs": 1940,
+  "n_projects": 1004,
+  "platform_share": {
+   "ILLUMINA": 0.996,
+   "ION_TORRENT": 0.004
+  },
+  "A_pooled_balanced": [
+   0.423,
+   0.36,
+   0.469
+  ],
+  "B_within_project": [
+   0.339,
+   0.266,
+   0.406
+  ],
+  "B_n_projects": 9,
+  "C_illumina_only": [
+   0.427,
+   0.377,
+   0.462
+  ],
+  "C_n_runs": 1933,
+  "D_between_project": [
+   0.724,
+   44
+  ]
+ }
+}

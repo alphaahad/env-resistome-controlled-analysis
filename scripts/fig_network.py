@@ -1,0 +1,27 @@
+"""Fig 7: bridge genes (host vs natural prevalence, project-weighted). Fig 8: stable co-occurrence network."""
+import numpy as np, pandas as pd, networkx as nx, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+COL = {"human":"#c0392b","animal_gut":"#8e5a2b","sewage":"#7d3c98","air_indoor":"#d4ac0d","soil":"#27ae60","freshwater":"#2e86c1","marine":"#154360","sediment":"#7f8c8d"}
+b = pd.read_csv("results/bridge_genes.csv", index_col=0)
+fig, ax = plt.subplots(figsize=(9,7))
+nb = b[~b.bridge]; ax.scatter(nb.host_max, nb.natural_max, s=8+60*nb.sewage, c="#ccc", alpha=.6, label="other genes")
+bb = b[b.bridge]; sc = ax.scatter(bb.host_max, bb.natural_max, s=8+60*bb.sewage, c=bb.sewage, cmap="Purples", vmin=0, vmax=1, ec="k", lw=.5, label="bridge genes")
+for g, r in bb.sort_values("natural_max", ascending=False).head(14).iterrows(): ax.annotate(g, (r.host_max, r.natural_max), fontsize=7, xytext=(3,3), textcoords="offset points")
+ax.axvline(.1, ls=":", c="k", lw=.8); ax.axhline(.1, ls=":", c="k", lw=.8)
+ax.set_xlabel("max prevalence in a host gut environment (human / animal), project-weighted")
+ax.set_ylabel("max prevalence in a natural environment (soil / water / sediment)")
+fig.colorbar(sc, ax=ax, label="prevalence in sewage (also marker size)")
+ax.set_title(f"Bridge genes: common in both host and natural environments ({int(b.bridge.sum())} of {len(b)})"); ax.legend(fontsize=8, loc="upper left")
+fig.tight_layout(); fig.savefig("figures/fig7_bridge_genes.png", dpi=150); plt.close(fig)
+N = nx.read_graphml("results/arg_network.graphml")
+N = N.subgraph(max(nx.connected_components(N), key=len) | set().union(*[c for c in nx.connected_components(N) if len(c) >= 3])).copy()
+pos = nx.spring_layout(N, seed=0, k=.35, weight="phi")
+fig, ax = plt.subplots(figsize=(13,10))
+nx.draw_networkx_edges(N, pos, ax=ax, width=[2.5*d["phi"] for _,_,d in N.edges(data=True)], alpha=.4)
+nx.draw_networkx_nodes(N, pos, ax=ax, node_size=[40+25*N.degree(v) for v in N], node_color=[COL.get(N.nodes[v]["home_env"],"#999") for v in N],
+                       edgecolors=["k" if str(N.nodes[v]["bridge"]).lower()=="true" else "w" for v in N], linewidths=1.6)
+nx.draw_networkx_labels(N, pos, ax=ax, font_size=6)
+for e, c in COL.items(): ax.scatter([], [], c=c, label=e)
+ax.scatter([], [], c="w", edgecolors="k", label="bridge gene (black ring)")
+ax.legend(fontsize=8, loc="lower left", title="environment where gene is most prevalent"); ax.axis("off")
+ax.set_title("Resistance genes that co-occur beyond shared habitat (φ ≥ 0.4 in ≥ 90% of project bootstraps); components with ≥ 3 genes")
+fig.tight_layout(); fig.savefig("figures/fig8_cooccurrence_network.png", dpi=150)

@@ -1,0 +1,25 @@
+{
+ "dropped_zero_class_sum": 4,
+ "n_runs": 50101,
+ "n_projects": 2785,
+ "runs_in_gulf_box": 130,
+ "runs_in_south_asia_box": 409,
+ "gulf_box_by_env": {
+  "marine": 89,
+  "sewage": 16,
+  "soil": 15,
+  "air_indoor": 10
+ },
+ "south_asia_box_by_env": {
+  "human": 297,
+  "marine": 74,
+  "sewage": 16,
+  "freshwater": 10,
+  "soil": 7,
+  "sediment": 5
+ },
+ "pca_explained_var": [
+  0.233,
+  0.114
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "runs": 1208,
+ "sites": 275,
+ "projects": 151,
+ "top_projects": {
+  "PRJEB34633": 196,
+  "PRJEB27054": 194,
+  "PRJEB13831": 192,
+  "PRJEB31650": 179,
+  "PRJNA388734": 42
+ },
+ "top_countries": {
+  "Denmark": 431,
+  "USA": 167,
+  "China": 59,
+  "Hong Kong S.A.R.": 53,
+  "Singapore": 52
+ },
+ "site_level_adj": {
+  "beta_per10C": 0.023,
+  "ci": [
+   -0.071,
+   0.116
+  ],
+  "p": 0.64,
+  "n": 271
+ },
+ "site_level_adj_clusterCountry": {
+  "beta_per10C": 0.023,
+  "ci": [
+   -0.076,
+   0.121
+  ],
+  "p": 0.65,
+  "n": 271
+ },
+ "country_level_adj": {
+  "beta_per10C": 0.018,
+  "ci": [
+   -0.112,
+   0.148
+  ],
+  "p": 0.79,
+  "n": 65
+ },
+ "site_level_adj_noDenmark": {
+  "beta_per10C": -0.004,
+  "ci": [
+   -0.094,
+   0.085
+  ],
+  "p": 0.93,
+  "n": 249
+ },
+ "global_pilot_PRJEB13831_adj": {
+  "beta_per10C": 0.139,
+  "ci": [
+   0.05,
+   0.229
+  ],
+  "p": 0.0023,
+  "n": 189
+ },
+ "leave_one_project_out_beta": {
+  "PRJEB34633": 0.066,
+  "PRJEB27054": 0.078,
+  "PRJEB13831": 0.078,
+  "PRJEB31650": 0.064,
+  "PRJNA388734": 0.062
+ }
+}

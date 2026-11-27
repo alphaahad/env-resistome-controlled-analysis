@@ -1,0 +1,42 @@
+{
+ "air_indoor": {
+  "n": 215,
+  "dropped_empty_runs": 0,
+  "spearman": 0.748
+ },
+ "animal_gut": {
+  "n": 400,
+  "dropped_empty_runs": 0,
+  "spearman": 0.801
+ },
+ "freshwater": {
+  "n": 400,
+  "dropped_empty_runs": 20,
+  "spearman": 0.164
+ },
+ "human": {
+  "n": 400,
+  "dropped_empty_runs": 4,
+  "spearman": 0.703
+ },
+ "marine": {
+  "n": 400,
+  "dropped_empty_runs": 63,
+  "spearman": 0.288
+ },
+ "sediment": {
+  "n": 400,
+  "dropped_empty_runs": 5,
+  "spearman": 0.145
+ },
+ "sewage": {
+  "n": 400,
+  "dropped_empty_runs": 0,
+  "spearman": 0.821
+ },
+ "soil": {
+  "n": 400,
+  "dropped_empty_runs": 13,
+  "spearman": 0.451
+ }
+}

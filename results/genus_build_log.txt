@@ -1,0 +1,11 @@
+rows read 5,000,000
+rows read 10,000,000
+rows read 15,000,000
+rows read 20,000,000
+rows read 25,000,000
+rows read 30,000,000
+rows read 35,000,000
+rows read 40,000,000
+rows read 45,000,000
+rows read 47,369,929
+{'runs_in_gene_matrix': 15406, 'runs_with_genus_data': 15406, 'runs_missing': 0, 'genera_kept': 5974, 'rows_scanned': 47369929}
