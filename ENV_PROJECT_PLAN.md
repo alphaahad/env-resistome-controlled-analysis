@@ -35,11 +35,11 @@ I found no climate-specific faculty. Climate enters as an *exposure*, not as the
 ### Plain-language background
 - **Antimicrobial resistance (AMR):** bacteria that survive antibiotics. Resistance travels on **antibiotic resistance genes (ARGs)**, which bacteria can share.
 - **Resistome:** every ARG in a sample. **Metagenome:** all the DNA sequenced from a sample (sewage, soil, gut) without growing anything in a lab.
-- **Why sewage matters:** a city's sewage is a pooled sample of its people. Munk et al. (2022) sequenced sewage from 243 cities in 101 countries. They found world region explained 16.2% of resistome variation, and the bacteria present tracked the resistome closely (Procrustes 0.871). They also note under-sampling of low- and middle-income countries and "unobserved conditions at sampling sites."
-- **Climate link:** MacFadden et al. (2018, *Nature Climate Change*) reported that clinical antibiotic resistance rises with local temperature in US cities. Whether this shows up in environmental metagenomes is an open question.
+- **Why sewage matters:** a city's sewage is a pooled sample of its people. Munk et al. (2022) sequenced sewage from 243 cities in 101 countries. They found world region explained 16.2% of resistome variation, and the bacteria present tracked the resistome closely (association 0.871 between bacteriome and resistome (Munk 2022; check Methods wording before calling it Procrustes)). They also note under-sampling of low- and middle-income countries and "unobserved conditions at sampling sites."
+- **Climate link:** MacFadden et al. (2018, *Nature Climate Change* 8:510-514, doi 10.1038/s41558-018-0161-6) reported, across 41 US states (2013-2015), that a 10 °C rise in local temperature was associated with a 4.2% relative increase in resistance (E. coli, adjusted; K. pneumoniae 2.2%, S. aureus 2.7% not significant). Ecologic design; the authors do not claim causality. Whether this shows up in environmental metagenomes is an open question.
 
 ### Data (open, CC BY 4.0)
-- **Martiny, Munk, Brinch, Aarestrup, Petersen (DTU): "A curated data resource of 214K metagenomes for characterization of the global resistome."** Zenodo, DOI 10.5281/zenodo.7553776. I believe the paper is in PLOS Biology (2022); confirm this before citing.
+- **Martiny, Munk, Brinch, Aarestrup, Petersen (DTU): "A curated data resource of 214K metagenomes for characterization of the global resistome."** Zenodo, DOI 10.5281/zenodo.7553776. Paper: Martiny et al., PLoS Biology 2022;20(9):e3001792, doi 10.1371/journal.pbio.3001792 ("...global *antimicrobial* resistome"; 214,095 sequencing runs from 146,732 samples, 6,307 projects). Cite the paper's own Zenodo DOI 10.5281/zenodo.6919377; 7553776 is a later version (v3, Jan 2023 correction).
   - `metadata.tsv` 37 MB, `ARG.tsv` 445 MB (ARG read counts), `diversity.tsv` 32 MB, `ResFinder_anno.tsv` 0.8 MB (gene → drug class). `rRNA` is 6.4 GB (genus counts). Load it only if needed, onto the 1 TB HDD.
 - **Covariates (country/site level, all public):** temperature from ERA5 or WorldClim; World Bank WDI (GDP, health spending); WHO/UNICEF JMP sanitation coverage; antibiotic consumption (WHO GLASS-AMC or the IHME/GRAM antibiotic-use estimates).
 - **Clinical check (optional):** IHME GRAM AMR burden estimates, to test whether sewage resistome tracks clinical resistance by country.
@@ -158,7 +158,7 @@ Code: `scripts/gene_network.py`, `scripts/fig_network.py`. Numbers: `results/bri
   - **Scope:** 274 genes with ≥ 2% prevalence were tested.
 
 **Results:**
-- **38 of 416 genes are bridges; 35 of them are also in ≥ 10% of sewage runs.** The strongest are tet(C), sul1, oqxB, ant(3'')-Ia, sul2, aph(3'')-Ib, aph(6)-Id and tet(A). Each sits in 27-46% of natural-environment runs, 14-44% of host-gut runs and 58-85% of sewage runs. sul1 is widely used in the literature as a marker of human-derived pollution. Check that claim against a source before citing it.
+- **38 of 416 genes are bridges; 35 of them are also in ≥ 10% of sewage runs.** The strongest are tet(C), sul1, oqxB, ant(3'')-Ia, sul2, aph(3'')-Ib, aph(6)-Id and tet(A). Each sits in 27-46% of natural-environment runs, 14-44% of host-gut runs and 58-85% of sewage runs. Literature check: Gillings et al. 2015 (ISME J 9:1269) propose the class 1 integron-integrase gene intI1, not sul1, as the pollution proxy; sul1 is commonly linked to intI1 but they state targeting specific resistance genes such as sul or tet is not a generic measure. So describe sul1 as integron-associated, not as a validated marker.
 - **Stable network:** 106 genes, 171 edges and 25 communities. The clearest modules:
   - **Gut-anaerobe module (16 genes):** tet(Q), tet(W), tet(O), tet(32), tet(40), tet(44), cfr(C), lnu(C), ant(6)-Ia, home human/animal gut. These are typical gut tetracycline genes. cfr(C) and lnu(C) link into it.
   - **Mobile multi-drug bundle (9 genes):** sul2, aph(3'')-Ib, aph(6)-Id, tet(A), ant(3'')-Ia, aadA2, cmlA1, mef(B), plus sul1 attached. Most are bridge genes. This is consistent with genes carried together on integrons/plasmids, which is the likely route between host and environment.
@@ -218,9 +218,9 @@ The CGM preprint is still open (7 placeholders, GitHub repo, venue). **Finish an
 - **UAE angle (state carefully):** AMR is a WHO priority and the Gulf region is under-represented in public metagenomes. Do not claim UAE-specific findings unless the metadata actually contains UAE samples.
 
 ## Open items to verify before relying on them
-- Accompanying paper citation for the Zenodo dataset (PLOS Biology 2022: unconfirmed).
+- Accompanying paper citation: RESOLVED (see Data section).
 - Metadata fields and per-environment counts (Day-1 check).
-- MacFadden 2018 effect numbers: read the paper before quoting.
+- MacFadden 2018 effect numbers: RESOLVED from PMC6201249 (Supplementary Table 3 antibiotic list not read).
 - Which antibiotic-use dataset to use (GLASS-AMC vs IHME/GRAM) and its licence.
 
 ## Sources
@@ -269,3 +269,15 @@ Conclusion: most of the earlier gut/sewage-vs-soil/water contrast is a detection
 Bray-Curtis, own implementation (Gower-centred, QR projection). Sample <=8 runs/project, <=300/env (1,963 runs, 1,167 projects; gut 103 and air 60 limited by project cap). p-values by permuting labels across projects (499 perms; floor p=0.002).
 Marginal R2 (resistome | bacteriome): environment 0.162 | 0.162; continent 0.052 | 0.043; year 0.025 | 0.038; platform 0.004 | 0.004. Sequential (env, +continent, +year, +platform) total 0.206 | 0.214. Richness>=10 subset: env 0.179 | 0.182, total 0.231 | 0.233. Env and continent p=0.002 (project-level) for both.
 Reading: environment is the largest measured factor (~16-18%), same for resistome and bacteriome; platform negligible; ~77-80% of variation unexplained (within-environment, study-specific). Caveat: year as many categories inflates its R2 slightly; adjusted R2 not computed. PERMANOVA also sensitive to dispersion differences (betadisper not run).
+
+## Literature verification (2026-12-08; sources PMC/Zenodo, Nature pages not opened)
+- Dataset paper: Martiny et al. PLoS Biol 2022;20(9):e3001792 (PMC9447899). CC BY 4.0. 214,095 runs / 146,732 samples / 6,307 projects. Title says "antimicrobial resistome".
+- MacFadden 2018: 41 US states, 4.2% per 10 °C (E. coli adjusted). My earlier "US cities" was wrong.
+- Munk 2022 (Nat Commun 13:7251, doi 10.1038/s41467-022-34312-7): 757 samples, 243 cities, 101 countries; region explains 16.2% (PERMANOVA); association 0.871 (n=757). "Procrustes" label not confirmed.
+- sul1: source recommends intI1, not sul1. Open: no second source that uses sul1 as a marker was found.
+- Not read in full: Gillings and Munk texts were read up to ~100k characters; quotes should be re-checked before citing.
+
+## PERMANOVA follow-up (2026-12-08; scripts/permanova_adjusted.py, results/permanova_adjusted.json)
+Adjusted R2 (resistome | bacteriome): env 0.159 | 0.159; continent 0.046 | 0.037; year as categories 0.016 | 0.029; year as one linear term 0.004 | 0.006; platform 0.002 | 0.002. All factors: 0.190 | 0.197 (year categorical) or 0.182 | 0.179 (year linear). So the earlier year effect was mostly inflated by many categories; true year effect is tiny.
+Dispersion test: environments differ in spread (resistome F=79.8, bacteriome F=37.5, perm p=0.002 for both; mean distance to centroid resistome 0.60 human to 0.75 marine). So part of the environment R2 may come from spread differences rather than only centre shifts; read the env result as "environments differ in centre and/or spread". Run-level only; not project-level permuted.
+Figures: fig4 relabelled in plain language; fig10 added (coupling by richness band).

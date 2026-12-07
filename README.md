@@ -10,6 +10,7 @@ Full running log, methods, caveats and open items: `ENV_PROJECT_PLAN.md`.
 - Bacterial genera predict environment better than ARGs (0.80 vs 0.67 on unseen studies); ARGs add ~0.00-0.01 on top. Holds with matched feature counts (416 vs 416).
 - PERMANOVA: environment explains ~16-18% of variation in both resistome and bacteriome; platform <1%; ~80% unexplained.
 - Resistome-bacteriome coupling: the apparent contrast between gut/sewage and soil/water is mostly a detection-depth (richness) artefact; see plan.
+- Adjusted PERMANOVA (year as one term, dispersion test): year effect is tiny; environments also differ in sample spread (see plan).
 - Bridge genes shared by host-gut and natural environments, plus a gene co-occurrence network.
 
 ## Reproducing

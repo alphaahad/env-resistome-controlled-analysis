@@ -1,0 +1,105 @@
+{
+ "n_runs": 1963,
+ "resistome": {
+  "env": {
+   "R2": 0.162,
+   "adjR2": 0.159,
+   "df": 7
+  },
+  "continent": {
+   "R2": 0.052,
+   "adjR2": 0.046,
+   "df": 11
+  },
+  "year_categorical": {
+   "R2": 0.025,
+   "adjR2": 0.016,
+   "df": 18
+  },
+  "year_linear": {
+   "R2": 0.005,
+   "adjR2": 0.004,
+   "df": 1
+  },
+  "platform": {
+   "R2": 0.004,
+   "adjR2": 0.002,
+   "df": 4
+  },
+  "all_year_cat": {
+   "R2": 0.206,
+   "adjR2": 0.19,
+   "df": 40
+  },
+  "all_year_lin": {
+   "R2": 0.191,
+   "adjR2": 0.182,
+   "df": 23
+  },
+  "dispersion": {
+   "mean_dist_to_centroid": {
+    "air_indoor": 0.638,
+    "animal_gut": 0.645,
+    "freshwater": 0.725,
+    "human": 0.603,
+    "marine": 0.749,
+    "sediment": 0.674,
+    "sewage": 0.628,
+    "soil": 0.687
+   },
+   "F": 79.81,
+   "perm_p": 0.002
+  }
+ },
+ "bacteriome": {
+  "env": {
+   "R2": 0.162,
+   "adjR2": 0.159,
+   "df": 7
+  },
+  "continent": {
+   "R2": 0.043,
+   "adjR2": 0.037,
+   "df": 11
+  },
+  "year_categorical": {
+   "R2": 0.038,
+   "adjR2": 0.029,
+   "df": 18
+  },
+  "year_linear": {
+   "R2": 0.006,
+   "adjR2": 0.006,
+   "df": 1
+  },
+  "platform": {
+   "R2": 0.004,
+   "adjR2": 0.002,
+   "df": 4
+  },
+  "all_year_cat": {
+   "R2": 0.214,
+   "adjR2": 0.197,
+   "df": 40
+  },
+  "all_year_lin": {
+   "R2": 0.189,
+   "adjR2": 0.179,
+   "df": 23
+  },
+  "dispersion": {
+   "mean_dist_to_centroid": {
+    "air_indoor": 0.563,
+    "animal_gut": 0.602,
+    "freshwater": 0.617,
+    "human": 0.612,
+    "marine": 0.613,
+    "sediment": 0.637,
+    "sewage": 0.626,
+    "soil": 0.55
+   },
+   "F": 37.5,
+   "perm_p": 0.002
+  }
+ }
+}
