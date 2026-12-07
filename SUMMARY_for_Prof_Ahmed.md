@@ -7,7 +7,7 @@ Code and results: github.com/alphaahad/env-resistome-mbzuai (private; I can add 
 Antibiotic-resistance genes (ARGs) are found in human guts, sewage, soil and water. Using a public global collection of metagenomes annotated against ResFinder, I asked: how much does the environment shape the resistome, and does the resistome carry information beyond which bacteria are present? This is a One Health question that links human, animal and environmental settings.
 
 ## Data and approach
-About 15,400 quality-filtered runs from 8 environments (human gut, animal gut, sewage, soil, freshwater, marine, sediment, indoor air), roughly 1,200 independent studies. I built the dataset, climate and country covariates, then ran statistical and machine-learning analyses. Models were always tested on studies or continents they had not seen, because random splits overstate accuracy when many runs come from one study.
+About 15,400 quality-filtered runs from 8 environments (human gut, animal gut, sewage, soil, freshwater, marine, sediment, indoor air), 2,663 independent studies. I built the dataset, climate and country covariates, then ran statistical and machine-learning analyses. Models were always tested on studies or continents they had not seen, because random splits overstate accuracy when many runs come from one study.
 
 ## Findings
 1. **Temperature:** no detectable link between local climate and resistance load once heavily over-sampled sewage studies are handled properly.
