@@ -299,8 +299,16 @@ Logistic model predicting zero-hit (n=163,868 runs, 3,997 projects clustered, re
 - Adjusted odds ratios for zero ARG hit vs human: sediment **99.6**, soil **59.2**, marine **48.5**, freshwater **31.1** (all p<1e-7); sewage **1.03** (p=0.963); animal_gut **0.144** (p=0.013); oral **0.062** (p=1.7e-11).
 Conclusion: Missing ARG hits are overwhelmingly a **sequencing-depth phenomenon** (200-700x fewer raw reads in zero-hit natural/human runs), with a strong residual environment signal even after adjusting for depth and platform.
 
-## Deferred future work (explicitly left open)
-- Recovering missing body-site annotations for ~95,000 generic `"Homo sapiens"` runs from public archive metadata APIs.
+## Recovered human body sites from ENA metadata (2026-12-27; scripts/recover_human_bodysite.py, results/human_bodysite_summary.json, results/human_bodysite_recovered.csv)
+Queried ENA Portal API at study level for all **314 QC-filtered generic `"Homo sapiens"` projects** (32,975 runs; 314/314 fetched in 57.4s, 0 failures, **32,964 matched**).
+- **Resolved: 24,822 / 32,975 (75.28%)** across 6 body sites (plus 8,153 unresolved, 24.72%, median load 123,164, richness 42):
+  - `human_gut`: **22,512 (68.27%)**, 187 projects — median load 134,334, richness 44.
+  - `human_skin`: **1,150 (3.49%)**, 13 projects — median load 22,226, richness 40.
+  - `human_oral`: **910 (2.76%)**, 25 projects — median load 64,022, richness 40.
+  - `human_airway`: **162 (0.49%)**, 11 projects — median load 71,324, richness 22.
+  - `human_urine_blood`: **62 (0.19%)**, 7 projects — median load 116.5, richness 3.5.
+  - `human_vaginal`: **26 (0.08%)**, 5 projects — median load 1,939, richness 14.
+Conclusion: The generic `"Homo sapiens"` pool is overwhelmingly **gut** (90.7% of resolved runs), while the ~7% non-gut runs (especially skin, oral, vaginal, and urine/blood) carry 2–1,000× lower median ARG loads—explaining part of the human-group spread and informing why indoor-air skin bacteria confusable with `"human"` appeared earlier. All four optional follow-up analyses are now complete.
 
 ## Sampling-month temperature & antibiotic-use adjustment (2026-12-27; scripts/climate_monthly_amu.py, results/climate_monthly_amu.json)
 Data added to D:\MBZUAI_data\resistome\: WorldClim v2.1 monthly `tavg` 10m rasters (wc2.1_10m_tavg_01..12.tif; sanity: Copenhagen Jan 0.8/Jul 16.9 °C, Delhi 14.4/30.9 °C, Abu Dhabi 18.8/34.6 °C) and WHO GLASS antibiotic consumption via OWID (2016–2023 mean, DDDs/1,000 inhabitants/day; 73 countries total, 51 matched in data).
