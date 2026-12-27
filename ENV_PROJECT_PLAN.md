@@ -300,5 +300,12 @@ Logistic model predicting zero-hit (n=163,868 runs, 3,997 projects clustered, re
 Conclusion: Missing ARG hits are overwhelmingly a **sequencing-depth phenomenon** (200-700x fewer raw reads in zero-hit natural/human runs), with a strong residual environment signal even after adjusting for depth and platform.
 
 ## Deferred future work (explicitly left open)
-- Country-level antibiotic-use covariates + month-matched temperature for a fairer climate test.
 - Recovering missing body-site annotations for ~95,000 generic `"Homo sapiens"` runs from public archive metadata APIs.
+
+## Sampling-month temperature & antibiotic-use adjustment (2026-12-27; scripts/climate_monthly_amu.py, results/climate_monthly_amu.json)
+Data added to D:\MBZUAI_data\resistome\: WorldClim v2.1 monthly `tavg` 10m rasters (wc2.1_10m_tavg_01..12.tif; sanity: Copenhagen Jan 0.8/Jul 16.9 °C, Delhi 14.4/30.9 °C, Abu Dhabi 18.8/34.6 °C) and WHO GLASS antibiotic consumption via OWID (2016–2023 mean, DDDs/1,000 inhabitants/day; 73 countries total, 51 matched in data).
+Coverage: 28,803 filtered runs with sampling-month temp (`YYYY-MM`); 14,744 runs matched to WHO GLASS AMU.
+- **Sewage, monthly vs annual temp (same subset, n=1,193 runs, 268 sites):** Run-level (clustered by project) drops from 1.451x (p=0.0043) to 1.152x (p=0.031); **site-level adjusted (n=268)** is null for both (annual 1.049x, p=0.681; **monthly 0.912x, p=0.367**). Country-level (n=65): monthly **0.924x (p=0.456)**. No-Denmark (n=246 sites): monthly **0.860x (p=0.060)**. PRJEB13831 country-level (n=59): monthly **1.087x (p=0.389)**.
+- **Other environments, monthly temp:** human (n=13,939; site-level n=600), soil (n=1,687; site-level n=197, 0.827x, p=0.136), freshwater (n=992; site-level n=193, 1.154x, p=0.674), and animal_gut (n=1,811; site-level n=28, 0.488x, p=0.284) are all null.
+- **Exploratory flag — sediment (n=419 runs, 99 sites):** positive association with sampling-month temp (site-level adjusted **1.762x, p=0.0032**; within-project FE **1.604x, p=0.025**). Treat as exploratory pending independent replication (multiple comparisons, modest n=99 sites).
+- **Antibiotic consumption (WHO GLASS AMU, sewage: n=803 runs, 142 sites, 35 countries):** Adding AMU barely moves the temp estimate (site-level 1.229x, p=0.078 -> **1.205x, p=0.113**; country-level 1.185x, p=0.237 -> **1.148x, p=0.329**). AMU itself (per +10 DDD/1,000/day) is borderline/null (site-level **1.218x, p=0.085**; country-level **1.194x, p=0.152**). Human (22 countries) and soil (9 countries) are both null. Caveat: WHO GLASS reports 2016–2023 human national usage only (not veterinary/agricultural use, and missing major countries such as the USA, China, and India).

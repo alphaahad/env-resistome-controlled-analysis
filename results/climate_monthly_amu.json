@@ -1,0 +1,765 @@
+{
+  "monthly_temp_sanity_degC": {
+    "Copenhagen": {
+      "jan_c": 0.8,
+      "jul_c": 16.9
+    },
+    "Delhi": {
+      "jan_c": 14.4,
+      "jul_c": 30.9
+    },
+    "Abu Dhabi": {
+      "jan_c": 18.8,
+      "jul_c": 34.6
+    }
+  },
+  "coverage": {
+    "total_runs": 65848,
+    "with_annual_temp": 31694,
+    "with_monthly_temp": 28803,
+    "with_amu_ddd": 14744,
+    "amu_countries_total_in_owid": 73,
+    "amu_years_in_owid": "2016-2023",
+    "amu_countries_matched_in_data": 51,
+    "amu_runs_by_env": {
+      "human": 8064,
+      "other": 2557,
+      "gut_unspecified": 1317,
+      "marine": 902,
+      "sewage": 852,
+      "soil": 406,
+      "freshwater": 249,
+      "animal_gut": 227,
+      "sediment": 109,
+      "air_indoor": 61
+    },
+    "monthly_temp_runs_by_env": {
+      "human": 13940,
+      "other": 5616,
+      "gut_unspecified": 1889,
+      "animal_gut": 1811,
+      "soil": 1687,
+      "sewage": 1193,
+      "marine": 1135,
+      "freshwater": 992,
+      "sediment": 419,
+      "air_indoor": 121
+    }
+  },
+  "monthly_vs_annual_by_env": {
+    "sewage": {
+      "n_runs": 1193,
+      "n_projects": 142,
+      "n_sites_cov": 268,
+      "run_clusterProj_annual": {
+        "n": 1193,
+        "beta": 0.1618,
+        "ci95": [
+          0.0508,
+          0.2728
+        ],
+        "fold_change": 1.451,
+        "p": 0.00427
+      },
+      "run_clusterProj_monthly": {
+        "n": 1193,
+        "beta": 0.0614,
+        "ci95": [
+          0.0055,
+          0.1172
+        ],
+        "fold_change": 1.152,
+        "p": 0.0312
+      },
+      "within_project_FE_annual": {
+        "n": 1193,
+        "beta": 0.1898,
+        "ci95": [
+          0.159,
+          0.2205
+        ],
+        "fold_change": 1.548,
+        "p": 1e-33
+      },
+      "within_project_FE_monthly": {
+        "n": 1193,
+        "beta": 0.0904,
+        "ci95": [
+          0.0538,
+          0.1269
+        ],
+        "fold_change": 1.231,
+        "p": 1.25e-06
+      },
+      "site_level_adj_annual": {
+        "n": 268,
+        "beta": 0.0208,
+        "ci95": [
+          -0.0784,
+          0.12
+        ],
+        "fold_change": 1.049,
+        "p": 0.681
+      },
+      "site_level_adj_monthly": {
+        "n": 268,
+        "beta": -0.0401,
+        "ci95": [
+          -0.1272,
+          0.047
+        ],
+        "fold_change": 0.912,
+        "p": 0.367
+      }
+    },
+    "human": {
+      "n_runs": 13939,
+      "n_projects": 171,
+      "n_sites_cov": 600,
+      "run_clusterProj_annual": {
+        "n": 13939,
+        "beta": 0.0743,
+        "ci95": [
+          -0.0965,
+          0.245
+        ],
+        "fold_change": 1.186,
+        "p": 0.394
+      },
+      "run_clusterProj_monthly": {
+        "n": 13939,
+        "beta": -0.0153,
+        "ci95": [
+          -0.1004,
+          0.0699
+        ],
+        "fold_change": 0.965,
+        "p": 0.726
+      },
+      "within_project_FE_annual": {
+        "n": 13939,
+        "beta": -0.009,
+        "ci95": [
+          -0.2895,
+          0.2715
+        ],
+        "fold_change": 0.979,
+        "p": 0.95
+      },
+      "within_project_FE_monthly": {
+        "n": 13939,
+        "beta": -0.0376,
+        "ci95": [
+          -0.0865,
+          0.0114
+        ],
+        "fold_change": 0.917,
+        "p": 0.133
+      },
+      "site_level_adj_annual": {
+        "n": 600,
+        "beta": -0.1093,
+        "ci95": [
+          -0.4256,
+          0.2071
+        ],
+        "fold_change": 0.778,
+        "p": 0.498
+      },
+      "site_level_adj_monthly": {
+        "n": 600,
+        "beta": -0.1698,
+        "ci95": [
+          -0.4325,
+          0.093
+        ],
+        "fold_change": 0.676,
+        "p": 0.205
+      }
+    },
+    "soil": {
+      "n_runs": 1687,
+      "n_projects": 909,
+      "n_sites_cov": 197,
+      "run_clusterProj_annual": {
+        "n": 1687,
+        "beta": 0.0275,
+        "ci95": [
+          -0.0576,
+          0.1126
+        ],
+        "fold_change": 1.065,
+        "p": 0.526
+      },
+      "run_clusterProj_monthly": {
+        "n": 1687,
+        "beta": -0.0409,
+        "ci95": [
+          -0.1527,
+          0.0709
+        ],
+        "fold_change": 0.91,
+        "p": 0.473
+      },
+      "within_project_FE_annual": {
+        "n": 1687,
+        "beta": -0.0764,
+        "ci95": [
+          -0.3686,
+          0.2159
+        ],
+        "fold_change": 0.839,
+        "p": 0.609
+      },
+      "within_project_FE_monthly": {
+        "n": 1687,
+        "beta": -0.0854,
+        "ci95": [
+          -0.413,
+          0.2422
+        ],
+        "fold_change": 0.822,
+        "p": 0.609
+      },
+      "site_level_adj_annual": {
+        "n": 197,
+        "beta": 0.0074,
+        "ci95": [
+          -0.1113,
+          0.126
+        ],
+        "fold_change": 1.017,
+        "p": 0.903
+      },
+      "site_level_adj_monthly": {
+        "n": 197,
+        "beta": -0.0823,
+        "ci95": [
+          -0.1904,
+          0.0259
+        ],
+        "fold_change": 0.827,
+        "p": 0.136
+      }
+    },
+    "freshwater": {
+      "n_runs": 992,
+      "n_projects": 418,
+      "n_sites_cov": 193,
+      "run_clusterProj_annual": {
+        "n": 992,
+        "beta": 0.0654,
+        "ci95": [
+          -0.1401,
+          0.2709
+        ],
+        "fold_change": 1.163,
+        "p": 0.533
+      },
+      "run_clusterProj_monthly": {
+        "n": 992,
+        "beta": 0.1082,
+        "ci95": [
+          -0.0768,
+          0.2933
+        ],
+        "fold_change": 1.283,
+        "p": 0.251
+      },
+      "within_project_FE_annual": {
+        "n": 992,
+        "beta": -0.0289,
+        "ci95": [
+          -0.8719,
+          0.8141
+        ],
+        "fold_change": 0.936,
+        "p": 0.946
+      },
+      "within_project_FE_monthly": {
+        "n": 992,
+        "beta": 0.0673,
+        "ci95": [
+          -0.0693,
+          0.2038
+        ],
+        "fold_change": 1.167,
+        "p": 0.334
+      },
+      "site_level_adj_annual": {
+        "n": 193,
+        "beta": 0.0343,
+        "ci95": [
+          -0.3794,
+          0.4479
+        ],
+        "fold_change": 1.082,
+        "p": 0.871
+      },
+      "site_level_adj_monthly": {
+        "n": 193,
+        "beta": 0.0624,
+        "ci95": [
+          -0.2285,
+          0.3532
+        ],
+        "fold_change": 1.154,
+        "p": 0.674
+      }
+    },
+    "sediment": {
+      "n_runs": 419,
+      "n_projects": 255,
+      "n_sites_cov": 99,
+      "run_clusterProj_annual": {
+        "n": 419,
+        "beta": 0.1382,
+        "ci95": [
+          0.0024,
+          0.2739
+        ],
+        "fold_change": 1.375,
+        "p": 0.046
+      },
+      "run_clusterProj_monthly": {
+        "n": 419,
+        "beta": 0.153,
+        "ci95": [
+          0.0415,
+          0.2645
+        ],
+        "fold_change": 1.422,
+        "p": 0.00715
+      },
+      "within_project_FE_annual": {
+        "n": 419,
+        "beta": 0.2943,
+        "ci95": [
+          -0.0647,
+          0.6534
+        ],
+        "fold_change": 1.969,
+        "p": 0.108
+      },
+      "within_project_FE_monthly": {
+        "n": 419,
+        "beta": 0.2051,
+        "ci95": [
+          0.0256,
+          0.3847
+        ],
+        "fold_change": 1.604,
+        "p": 0.0251
+      },
+      "site_level_adj_annual": {
+        "n": 99,
+        "beta": 0.1624,
+        "ci95": [
+          -0.2118,
+          0.5365
+        ],
+        "fold_change": 1.453,
+        "p": 0.395
+      },
+      "site_level_adj_monthly": {
+        "n": 99,
+        "beta": 0.2461,
+        "ci95": [
+          0.0827,
+          0.4096
+        ],
+        "fold_change": 1.762,
+        "p": 0.00316
+      }
+    },
+    "animal_gut": {
+      "n_runs": 1811,
+      "n_projects": 24,
+      "n_sites_cov": 28,
+      "run_clusterProj_annual": {
+        "n": 1811,
+        "beta": 0.4905,
+        "ci95": [
+          0.3473,
+          0.6338
+        ],
+        "fold_change": 3.094,
+        "p": 1.93e-11
+      },
+      "run_clusterProj_monthly": {
+        "n": 1811,
+        "beta": 0.2463,
+        "ci95": [
+          0.039,
+          0.4536
+        ],
+        "fold_change": 1.763,
+        "p": 0.0199
+      },
+      "within_project_FE_annual": {
+        "n": 1811,
+        "beta": 0.2655,
+        "ci95": [
+          0.2113,
+          0.3198
+        ],
+        "fold_change": 1.843,
+        "p": 8.5e-22
+      },
+      "within_project_FE_monthly": {
+        "n": 1811,
+        "beta": 0.1687,
+        "ci95": [
+          0.0446,
+          0.2928
+        ],
+        "fold_change": 1.475,
+        "p": 0.00773
+      },
+      "site_level_adj_annual": {
+        "n": 28,
+        "beta": -0.0684,
+        "ci95": [
+          -0.7194,
+          0.5827
+        ],
+        "fold_change": 0.854,
+        "p": 0.837
+      },
+      "site_level_adj_monthly": {
+        "n": 28,
+        "beta": -0.3112,
+        "ci95": [
+          -0.8807,
+          0.2584
+        ],
+        "fold_change": 0.488,
+        "p": 0.284
+      }
+    }
+  },
+  "sewage_monthly_checks": {
+    "site_noDenmark_annual": {
+      "n": 246,
+      "beta": -0.007,
+      "ci95": [
+        -0.0965,
+        0.0825
+      ],
+      "fold_change": 0.984,
+      "p": 0.878
+    },
+    "site_noDenmark_monthly": {
+      "n": 246,
+      "beta": -0.0657,
+      "ci95": [
+        -0.1343,
+        0.0028
+      ],
+      "fold_change": 0.86,
+      "p": 0.0601
+    },
+    "country_level_annual": {
+      "n": 65,
+      "beta": 0.0157,
+      "ci95": [
+        -0.1135,
+        0.145
+      ],
+      "fold_change": 1.037,
+      "p": 0.812
+    },
+    "country_level_monthly": {
+      "n": 65,
+      "beta": -0.0345,
+      "ci95": [
+        -0.1252,
+        0.0562
+      ],
+      "fold_change": 0.924,
+      "p": 0.456
+    },
+    "PRJEB13831_runs_annual": {
+      "n": 189,
+      "beta": 0.1392,
+      "ci95": [
+        0.0496,
+        0.2289
+      ],
+      "fold_change": 1.378,
+      "p": 0.00233
+    },
+    "PRJEB13831_runs_monthly": {
+      "n": 189,
+      "beta": 0.0766,
+      "ci95": [
+        0.0148,
+        0.1383
+      ],
+      "fold_change": 1.193,
+      "p": 0.0151
+    },
+    "PRJEB13831_countries_annual": {
+      "n": 59,
+      "beta": 0.0792,
+      "ci95": [
+        -0.0424,
+        0.2008
+      ],
+      "fold_change": 1.2,
+      "p": 0.202
+    },
+    "PRJEB13831_countries_monthly": {
+      "n": 59,
+      "beta": 0.0364,
+      "ci95": [
+        -0.0464,
+        0.1192
+      ],
+      "fold_change": 1.087,
+      "p": 0.389
+    }
+  },
+  "amu_adjustment_models": {
+    "sewage": {
+      "n_runs": 803,
+      "n_sites": 142,
+      "n_countries": 35,
+      "countries": [
+        "Austria",
+        "Canada",
+        "Colombia",
+        "Croatia",
+        "Czech Republic",
+        "Denmark",
+        "Ethiopia",
+        "Finland",
+        "Georgia",
+        "Germany",
+        "Hong Kong S.A.R.",
+        "Iceland",
+        "Iran",
+        "Ireland",
+        "Italy",
+        "Kenya",
+        "Latvia",
+        "Malaysia",
+        "Malta",
+        "Nepal",
+        "Norway",
+        "Peru",
+        "Poland",
+        "Senegal",
+        "Singapore",
+        "Slovenia",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Tanzania",
+        "Uganda",
+        "United Kingdom",
+        "Zambia"
+      ],
+      "site_temp_without_amu": {
+        "n": 142,
+        "beta": 0.0896,
+        "ci95": [
+          -0.0102,
+          0.1894
+        ],
+        "fold_change": 1.229,
+        "p": 0.0783
+      },
+      "site_temp_with_amu": {
+        "n": 142,
+        "beta": 0.0811,
+        "ci95": [
+          -0.0191,
+          0.1814
+        ],
+        "fold_change": 1.205,
+        "p": 0.113
+      },
+      "site_amu_effect_per10DDD": {
+        "n": 142,
+        "beta": 0.0855,
+        "ci95": [
+          -0.0118,
+          0.1828
+        ],
+        "fold_change": 1.218,
+        "p": 0.0849
+      },
+      "country_temp_without_amu": {
+        "n": 35,
+        "beta": 0.0738,
+        "ci95": [
+          -0.0486,
+          0.1961
+        ],
+        "fold_change": 1.185,
+        "p": 0.237
+      },
+      "country_temp_with_amu": {
+        "n": 35,
+        "beta": 0.0598,
+        "ci95": [
+          -0.0601,
+          0.1797
+        ],
+        "fold_change": 1.148,
+        "p": 0.329
+      },
+      "country_amu_effect_per10DDD": {
+        "n": 35,
+        "beta": 0.0769,
+        "ci95": [
+          -0.0284,
+          0.1823
+        ],
+        "fold_change": 1.194,
+        "p": 0.152
+      }
+    },
+    "human": {
+      "n_runs": 4105,
+      "n_sites": 118,
+      "n_countries": 22,
+      "countries": [
+        "Bangladesh",
+        "Belgium",
+        "Canada",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Hong Kong S.A.R.",
+        "Ireland",
+        "Italy",
+        "Kenya",
+        "Latvia",
+        "Mali",
+        "Norway",
+        "Peru",
+        "Russia",
+        "Singapore",
+        "South Africa",
+        "Spain",
+        "Sweden",
+        "Tanzania",
+        "United Kingdom"
+      ],
+      "site_temp_without_amu": {
+        "n": 118,
+        "beta": 0.4911,
+        "ci95": [
+          -0.1833,
+          1.1656
+        ],
+        "fold_change": 3.098,
+        "p": 0.153
+      },
+      "site_temp_with_amu": {
+        "n": 118,
+        "beta": 0.4819,
+        "ci95": [
+          -0.1613,
+          1.1252
+        ],
+        "fold_change": 3.034,
+        "p": 0.142
+      },
+      "site_amu_effect_per10DDD": {
+        "n": 118,
+        "beta": 0.0791,
+        "ci95": [
+          -0.3774,
+          0.5356
+        ],
+        "fold_change": 1.2,
+        "p": 0.734
+      },
+      "country_temp_without_amu": {
+        "n": 22,
+        "beta": 0.6955,
+        "ci95": [
+          -0.3969,
+          1.7879
+        ],
+        "fold_change": 4.96,
+        "p": 0.212
+      },
+      "country_temp_with_amu": {
+        "n": 22,
+        "beta": 0.6744,
+        "ci95": [
+          -0.4825,
+          1.8312
+        ],
+        "fold_change": 4.725,
+        "p": 0.253
+      },
+      "country_amu_effect_per10DDD": {
+        "n": 22,
+        "beta": -0.2313,
+        "ci95": [
+          -1.5522,
+          1.0895
+        ],
+        "fold_change": 0.587,
+        "p": 0.731
+      }
+    },
+    "soil": {
+      "n_runs": 406,
+      "n_sites": 26,
+      "n_countries": 9,
+      "countries": [
+        "Canada",
+        "Colombia",
+        "Finland",
+        "France",
+        "Germany",
+        "Italy",
+        "Malaysia",
+        "Sweden",
+        "United Kingdom"
+      ],
+      "site_temp_without_amu": {
+        "n": 26,
+        "beta": 0.6314,
+        "ci95": [
+          -0.2956,
+          1.5585
+        ],
+        "fold_change": 4.28,
+        "p": 0.182
+      },
+      "site_temp_with_amu": {
+        "n": 26,
+        "beta": 0.5467,
+        "ci95": [
+          -0.2941,
+          1.3875
+        ],
+        "fold_change": 3.521,
+        "p": 0.203
+      },
+      "site_amu_effect_per10DDD": {
+        "n": 26,
+        "beta": 0.3401,
+        "ci95": [
+          -0.181,
+          0.8612
+        ],
+        "fold_change": 2.188,
+        "p": 0.201
+      },
+      "country_temp_without_amu": null,
+      "country_temp_with_amu": null,
+      "country_amu_effect_per10DDD": null
+    }
+  }
+}
