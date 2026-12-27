@@ -1,0 +1,253 @@
+{
+  "counts": {
+    "runs_total_metadata": 214022,
+    "runs_with_arg_hits": 119232,
+    "runs_zero_hit_in_diversity": 93123,
+    "runs_absent_from_both": 1667,
+    "analyzed_runs_in_div_or_arg": 212355,
+    "overall_zero_hit_pct": 43.85
+  },
+  "covariate_availability": {
+    "hit_runs_phyla_present_pct": 99.87,
+    "zero_runs_phyla_present_pct": 100.0,
+    "hit_runs_raw_reads_present_pct": 100.0,
+    "zero_runs_raw_reads_present_pct": 100.0
+  },
+  "project_level_zero_hits": {
+    "total_projects": 6304,
+    "projects_100pct_zero_hit": 426,
+    "projects_0pct_zero_hit": 5365
+  },
+  "by_platform": {
+    "ILLUMINA": {
+      "total": 197653,
+      "zero_hits": 86624,
+      "zero_pct": 43.83,
+      "median_raw_reads": 1147815.0
+    },
+    "ION_TORRENT": {
+      "total": 6765,
+      "zero_hits": 554,
+      "zero_pct": 8.19,
+      "median_raw_reads": 3516577.0
+    },
+    "LS454": {
+      "total": 6405,
+      "zero_hits": 5853,
+      "zero_pct": 91.38,
+      "median_raw_reads": 7813.0
+    },
+    "OXFORD_NANOPORE": {
+      "total": 1156,
+      "zero_hits": 42,
+      "zero_pct": 3.63,
+      "median_raw_reads": 186938.0
+    },
+    "BGISEQ": {
+      "total": 328,
+      "zero_hits": 32,
+      "zero_pct": 9.76,
+      "median_raw_reads": 16191860.5
+    },
+    "ABI_SOLID": {
+      "total": 35,
+      "zero_hits": 8,
+      "zero_pct": 22.86,
+      "median_raw_reads": 13746293.0
+    }
+  },
+  "by_continent": {
+    "North America": {
+      "total": 66059,
+      "zero_hits": 31324,
+      "zero_pct": 47.42
+    },
+    "MISSING": {
+      "total": 58513,
+      "zero_hits": 15671,
+      "zero_pct": 26.78
+    },
+    "Europe": {
+      "total": 33852,
+      "zero_hits": 13464,
+      "zero_pct": 39.77
+    },
+    "Oceania": {
+      "total": 24329,
+      "zero_hits": 20518,
+      "zero_pct": 84.34
+    },
+    "Asia": {
+      "total": 14800,
+      "zero_hits": 1948,
+      "zero_pct": 13.16
+    },
+    "Pacific Ocean": {
+      "total": 8062,
+      "zero_hits": 6890,
+      "zero_pct": 85.46
+    },
+    "Africa": {
+      "total": 2448,
+      "zero_hits": 1123,
+      "zero_pct": 45.87
+    },
+    "Atlantic Ocean": {
+      "total": 1818,
+      "zero_hits": 1165,
+      "zero_pct": 64.08
+    },
+    "South America": {
+      "total": 1556,
+      "zero_hits": 491,
+      "zero_pct": 31.56
+    },
+    "Antarctica": {
+      "total": 335,
+      "zero_hits": 58,
+      "zero_pct": 17.31
+    },
+    "Southern Ocean": {
+      "total": 332,
+      "zero_hits": 332,
+      "zero_pct": 100.0
+    },
+    "Arctic Ocean": {
+      "total": 112,
+      "zero_hits": 55,
+      "zero_pct": 49.11
+    },
+    "Indian Ocean": {
+      "total": 108,
+      "zero_hits": 64,
+      "zero_pct": 59.26
+    },
+    "Red Sea": {
+      "total": 23,
+      "zero_hits": 19,
+      "zero_pct": 82.61
+    },
+    "Norwegian Sea": {
+      "total": 8,
+      "zero_hits": 1,
+      "zero_pct": 12.5
+    }
+  },
+  "logistic_model_summary": {
+    "n_runs_modeled": 163868,
+    "n_projects_clustered": 3997,
+    "reference_env": "human",
+    "pseudo_r2_depth_only": 0.7638,
+    "pseudo_r2_depth_plus_env": 0.8524,
+    "odds_ratios_for_zero_arg_hit": {
+      "env:air_indoor": {
+        "log_odds": 0.447,
+        "odds_ratio": 1.564,
+        "ci95_or": [
+          0.632,
+          3.869
+        ],
+        "p": 0.333
+      },
+      "env:animal_gut": {
+        "log_odds": -1.937,
+        "odds_ratio": 0.144,
+        "ci95_or": [
+          0.031,
+          0.662
+        ],
+        "p": 0.0128
+      },
+      "env:freshwater": {
+        "log_odds": 3.438,
+        "odds_ratio": 31.135,
+        "ci95_or": [
+          8.988,
+          107.851
+        ],
+        "p": 5.82e-08
+      },
+      "env:gut_unspecified": {
+        "log_odds": 0.678,
+        "odds_ratio": 1.969,
+        "ci95_or": [
+          0.55,
+          7.05
+        ],
+        "p": 0.298
+      },
+      "env:marine": {
+        "log_odds": 3.881,
+        "odds_ratio": 48.458,
+        "ci95_or": [
+          14.52,
+          161.721
+        ],
+        "p": 2.77e-10
+      },
+      "env:oral": {
+        "log_odds": -2.774,
+        "odds_ratio": 0.062,
+        "ci95_or": [
+          0.028,
+          0.14
+        ],
+        "p": 1.67e-11
+      },
+      "env:sediment": {
+        "log_odds": 4.601,
+        "odds_ratio": 99.562,
+        "ci95_or": [
+          29.594,
+          334.958
+        ],
+        "p": 1.06e-13
+      },
+      "env:sewage": {
+        "log_odds": 0.03,
+        "odds_ratio": 1.03,
+        "ci95_or": [
+          0.292,
+          3.632
+        ],
+        "p": 0.963
+      },
+      "env:soil": {
+        "log_odds": 4.081,
+        "odds_ratio": 59.2,
+        "ci95_or": [
+          17.502,
+          200.24
+        ],
+        "p": 5.24e-11
+      },
+      "log_raw": {
+        "log_odds": -3.885,
+        "odds_ratio": 0.021,
+        "ci95_or": [
+          0.012,
+          0.034
+        ],
+        "p": 3.04e-52
+      },
+      "log_phyla": {
+        "log_odds": 1.322,
+        "odds_ratio": 3.75,
+        "ci95_or": [
+          2.397,
+          5.868
+        ],
+        "p": 7.1e-09
+      },
+      "plat_illumina": {
+        "log_odds": -0.421,
+        "odds_ratio": 0.656,
+        "ci95_or": [
+          0.228,
+          1.888
+        ],
+        "p": 0.435
+      }
+    }
+  }
+}

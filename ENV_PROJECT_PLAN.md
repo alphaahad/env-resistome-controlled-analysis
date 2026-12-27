@@ -281,3 +281,24 @@ Reading: environment is the largest measured factor (~16-18%), same for resistom
 Adjusted R2 (resistome | bacteriome): env 0.159 | 0.159; continent 0.046 | 0.037; year as categories 0.016 | 0.029; year as one linear term 0.004 | 0.006; platform 0.002 | 0.002. All factors: 0.190 | 0.197 (year categorical) or 0.182 | 0.179 (year linear). So the earlier year effect was mostly inflated by many categories; true year effect is tiny.
 Dispersion test: environments differ in spread (resistome F=79.8, bacteriome F=37.5, perm p=0.002 for both; mean distance to centroid resistome 0.60 human to 0.75 marine). So part of the environment R2 may come from spread differences rather than only centre shifts; read the env result as "environments differ in centre and/or spread". Run-level only; not project-level permuted.
 Figures: fig4 relabelled in plain language; fig10 added (coupling by richness band).
+
+## Shipping-distance confound check: 2016 global sewage pilot PRJEB13831 (2026-12-27; scripts/sewage_pilot_distance.py, results/sewage_pilot_distance.json)
+Question: In the one exception where sewage load rose with temperature (PRJEB13831: 1.38x per +10 °C, p=0.0023), is great-circle shipping distance to Copenhagen/DTU (55.6761°N, 12.5683°E) confounding the temperature effect?
+Data: 189 runs from 59 countries; distance range 0–18,133 km (median 4,846 km); correlation with temperature r=0.462 (linear) / 0.491 (log10 distance). VIF in joint model: t10=2.22, dist_1000km=1.35.
+- Run-level (n=189, clustered by country): temp-only 1.378x (p=0.0023); distance-only linear 1.020x/1000 km (p=0.165), log 1.172x (p=0.065). Joint temp + linear distance: **temp stays 1.380x (p=0.0084)**, **distance drops to 1.000x (p=0.978)**. Joint temp + log distance: **temp 1.342x (p=0.0094)**, **log distance 1.055x (p=0.411)**.
+- Country-level collapse (n=59 countries, HC3): temp-only drops to **1.200x (CI -0.042 to 0.201, p=0.202)**; joint temp + linear distance **1.209x (p=0.371)**, distance **0.998x (p=0.955)**; joint temp + log distance **1.184x (p=0.335)**, log distance **1.032x (p=0.880)**.
+Conclusion: Shipping distance proxy does **not** explain the PRJEB13831 run-level temperature slope—repeated samples within countries do. Collapsed to one point per country (n=59), even the single-protocol 2016 pilot is non-significant. Caveat: great-circle distance is only a proxy for actual cold-chain transit duration.
+
+## Zero-ARG-hit runs analysis (2026-12-27; scripts/zero_arg_analysis.py, results/zero_arg_summary.json, results/zero_arg_by_env.csv)
+Counts: 214,022 metadata runs -> 119,232 with >=1 ARG hit, **93,123 zero-hit runs in diversity.tsv (43.85%)**, 1,667 absent from both (212,355 analyzed). Project-level: 426 of 6,304 projects are 100% zero-hit; 5,365 are 0% zero-hit.
+Zero-hit rate & median raw reads (hit vs zero):
+- marine: 81.26% (20.6M vs 97.6k); freshwater: 69.01% (22.8M vs 65.5k); sediment: 57.33% (20.5M vs 59.6k); soil: 51.21% (27.0M vs 37.2k); human: 39.27% (5.57M vs 25.9k); gut_unspecified: 11.94% (4.00M vs 184k); air_indoor: 4.29% (1.80M vs 1.76M); oral: 1.79% (246k vs 162k); sewage: 1.55% (11.4M vs 3.14M); animal_gut: 0.55% (3.11M vs 1.57M).
+Platform: LS454 91.38% zero-hit (median 7.8k reads), ILLUMINA 43.83% (1.15M), ION_TORRENT 8.19% (3.52M), OXFORD_NANOPORE 3.63% (187k).
+Logistic model predicting zero-hit (n=163,868 runs, 3,997 projects clustered, reference=human):
+- Depth + platform alone: pseudo-R2 = **0.7638**; adding environment: pseudo-R2 = **0.8524** (+0.0886).
+- Adjusted odds ratios for zero ARG hit vs human: sediment **99.6**, soil **59.2**, marine **48.5**, freshwater **31.1** (all p<1e-7); sewage **1.03** (p=0.963); animal_gut **0.144** (p=0.013); oral **0.062** (p=1.7e-11).
+Conclusion: Missing ARG hits are overwhelmingly a **sequencing-depth phenomenon** (200-700x fewer raw reads in zero-hit natural/human runs), with a strong residual environment signal even after adjusting for depth and platform.
+
+## Deferred future work (explicitly left open)
+- Country-level antibiotic-use covariates + month-matched temperature for a fairer climate test.
+- Recovering missing body-site annotations for ~95,000 generic `"Homo sapiens"` runs from public archive metadata APIs.

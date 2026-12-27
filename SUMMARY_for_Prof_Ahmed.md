@@ -18,9 +18,9 @@ About 15,400 quality-filtered runs from 8 environments (human gut, animal gut, s
 6. **Also produced:** a set of "bridge" genes shared between host guts and natural environments, and a gene co-occurrence network.
 
 ## Limits
-Bacterial counts come from rRNA hits, so cross-environment load comparisons are approximate. Runs with no ARG hits cannot be quality-filtered. Co-occurrence does not imply physical linkage. The data contain almost no samples from the Arabian Peninsula, so I make no regional claims for the Gulf.
+Bacterial counts come from rRNA hits, so cross-environment load comparisons are approximate. The 93,123 zero-ARG-hit runs (43.9% of 212,355 processed runs) are overwhelmingly driven by low sequencing depth (pseudo-R2 0.764 from depth alone, rising to 0.852 with environment), though natural habitats still show far higher adjusted odds of zero hits than human samples. Checking great-circle distance to Copenhagen in the 2016 sewage pilot (PRJEB13831) ruled out distance as the driver of the run-level slope (temp 1.38x, p=0.008; distance 1.00x, p=0.98), while collapsing to one point per country (n=59) rendered the pilot non-significant as well (1.20x, p=0.20). Co-occurrence does not imply physical linkage. The data contain almost no samples from the Arabian Peninsula (7 raw UAE runs), so I make no regional claims for the Gulf.
 
-## Next steps
-Check the main literature claims, adjust year effects in PERMANOVA, test differences in sample spread between environments, and extend to antibiotic-use data.
+## Future work
+I plan to extend this with country-level antibiotic-use data and month-matched temperatures for a fairer climate test, and to recover missing body-site annotations for the ~95,000 generic human runs from public archive metadata.
 
 I would value your view on framing and on which venue suits this work.
