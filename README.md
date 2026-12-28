@@ -3,7 +3,7 @@
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Source Data: CC BY 4.0](https://img.shields.io/badge/source%20data-CC%20BY%204.0-lightgrey.svg)](https://zenodo.org/records/7553776)
 
-Code, result tables, and figures for **"Does the environmental resistome carry signal beyond bacterial taxonomy? A controlled analysis of 214,022 global metagenomes"** (Ahad Nadeem).
+Code, result tables, and figures for **"Effects of Environmental Factors on Bacterial Resistomes, and the Potential of Bacterial and Resistome Profiles to Predict Environmental Conditions"** (Ahad Nadeem).
 
 Using the curated DTU 214K-metagenome resistome resource (*PLoS Biology*, 2022), this study tests climate associations, habitat prediction across unseen studies and continents, resistome–bacteriome coupling, zero-ARG-hit non-detection, and ENA body-site recovery—with explicit controls designed to catch repeated-sampling inflation, taxonomy confounding, and detection-depth artefacts.
 
