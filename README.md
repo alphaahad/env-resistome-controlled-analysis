@@ -2,6 +2,7 @@
 
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Source Data: CC BY 4.0](https://img.shields.io/badge/source%20data-CC%20BY%204.0-lightgrey.svg)](https://zenodo.org/records/7553776)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25728728.svg)](https://doi.org/10.5281/zenodo.25728728)
 
 Code, result tables, and figures for **"Effects of Environmental Factors on Bacterial Resistomes, and the Potential of Bacterial and Resistome Profiles to Predict Environmental Conditions"** (Ahad Nadeem).
 

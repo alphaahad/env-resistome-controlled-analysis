@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, results, or preprint, please cite as below."
+type: software
+title: "env-resistome-controlled-analysis"
+abstract: >-
+  Code, result tables, and figures for a controlled analysis of climate associations,
+  habitat prediction, taxonomic controls, and detection-depth confounding across 214,022 global metagenomes.
+authors:
+  - family-names: Nadeem
+    given-names: Ahad
+    orcid: "https://orcid.org/0009-0002-7224-6088"
+version: 1.0.0
+date-released: "2026-12-29"
+license: MIT
+repository-code: "https://github.com/alphaahad/env-resistome-controlled-analysis"
+preferred-citation:
+  type: article
+  title: "Effects of Environmental Factors on Bacterial Resistomes, and the Potential of Bacterial and Resistome Profiles to Predict Environmental Conditions"
+  authors:
+    - family-names: Nadeem
+      given-names: Ahad
+      orcid: "https://orcid.org/0009-0002-7224-6088"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25728728"
+  url: "https://doi.org/10.5281/zenodo.25728728"
+keywords:
+  - antimicrobial resistance
+  - resistome
+  - metagenomics
+  - One Health
+  - taxonomy control
+  - null result
